@@ -1,4 +1,5 @@
 import { Hero } from"./sections/hero";
+import { MobileHero } from "./sections/mobile-hero";
 import { Features } from"./sections/features";
 import Solutions from"./sections/solutions";
 import { Performance } from"./sections/performance";
@@ -27,6 +28,7 @@ const homeFaqs = [
 export function HomeView() {
  return (
  <main className="min-h-screen bg-white dark:bg-gray-900">
+    <MobileHero />
     <Hero />
     <Credibility />
     <Features />

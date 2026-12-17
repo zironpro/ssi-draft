@@ -209,7 +209,7 @@ export function Hero() {
       onMouseMove={handleMouseMove}
       onMouseEnter={() => setIsHovering(true)}
       onMouseLeave={() => setIsHovering(false)}
-      className="group relative flex h-screen w-full items-center overflow-hidden bg-[#F3F3ED]"
+      className="group relative hidden md:flex h-screen w-full items-center overflow-hidden bg-[#F3F3ED]"
     >
       {/* Background Layer with Parallax */}
       <motion.div
