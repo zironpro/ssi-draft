@@ -31,7 +31,7 @@ const solutions = [
     id: 7,
     title: "Solar Safety Film",
     slug: "solar-safety",
-    features: ["Dual-Action Solar & Safety", "Infrared Heat Rejection", "Certified Anti-Shatter Defense"],
+    features: ["Dual-Action Solar Safety", "Infrared Heat Rejection", "Certified Anti-Shatter Defense"],
     image: "/solutions/solar-safety.webp",
     className: "md:col-span-2 md:row-span-1",
   },

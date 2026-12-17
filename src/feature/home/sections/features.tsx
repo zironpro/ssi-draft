@@ -45,8 +45,8 @@ const features = [
 
 export function Features() {
   return (
-    <section className="py-12 md:py-16 lg:py-20 bg-[var(--surface-primary)] text-[var(--foreground)] font-sans border-b border-[var(--border-light)]">
-      <div className="container-master flex flex-col gap-10 md:gap-14">
+    <section className="py-10 md:py-14 bg-[var(--surface-primary)] text-[var(--foreground)] font-sans border-b border-[var(--border-light)]">
+      <div className="container-master flex flex-col gap-10 md:gap-12">
         {/* Header Section */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:gap-12">
           <motion.div
@@ -62,18 +62,6 @@ export function Features() {
             <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-heading font-bold tracking-[0.06em] leading-tight text-balance uppercase text-[var(--foreground)]">
               Why Window Film?
             </h2>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            className="max-w-md lg:pb-1"
-          >
-            {/* <p className="text-xs md:text-sm text-[var(--color-deep-forest)]/70 leading-relaxed text-pretty">
-              Window films enhance indoor comfort, eliminate glare, provide daytime privacy, lower cooling costs, and provide certified anti-shatter glass protection.
-            </p> */}
           </motion.div>
         </div>
 

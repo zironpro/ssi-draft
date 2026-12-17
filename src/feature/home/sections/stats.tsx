@@ -5,8 +5,8 @@ import { motion } from"framer-motion";
 
 const stats = [
  { value:"500+", label:"Projects Completed" },
- { value:"98%", label:"Customer Satisfaction" },
- { value:"10+", label:"Years of Experience" },
+ { value:"4.9★", label:"Rated on Google Reviews" },
+ { value:"14+", label:"Years of Experience" },
  { value:"5", label:"Product Categories" }
 ];
 

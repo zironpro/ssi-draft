@@ -451,7 +451,7 @@ export const productsData: Record<string, Category> = {
     name: "Exterior Sun Control Window Film",
     slug: "exterior-sun-control-window-film",
     shortDescription: "Heavy-duty weather-resistant exterior films that stop heat at the first point of contact before it penetrates the glazing.",
-    heroImage: "/products/exterior-sun-control-film.png",
+    heroImage: "/products/exterior-sun-control.png",
     heroSubtitle: "Engineered Outside Weather (OSW) films for skylights, double-glazed units, and hard-to-access facades.",
     descriptionTitle: "Maximum solar defense applied directly to the outside face of the glass.",
     descriptionParagraphs: [
@@ -459,7 +459,7 @@ export const productsData: Record<string, Category> = {
       "This exterior application is particularly vital for modern tinted, laminated, Low-E, and double-glazed insulated units (IGUs) where interior films could otherwise cause thermal stress fractures.",
       "Formulated with durable hard-coat outdoor weathering technology, these films resist sand abrasion, intense UV weathering, rain, and environmental pollutants in demanding regional climates."
     ],
-    descriptionImage: "/products/exterior-sun-control-film.png",
+    descriptionImage: "/products/exterior-sun-control.png",
     subProducts: {
       "sun-control-series-osw": {
         name: "Sun Control Series OSW (Outside Weather)",
@@ -594,7 +594,7 @@ export const productsData: Record<string, Category> = {
     name: "Anchor Systems",
     slug: "anchor-systems",
     shortDescription: "Advanced structural attachment systems anchoring safety-filmed glass directly into the window frame to withstand severe blasts and forced entry.",
-    heroImage: "/sub-products/anchor-systems.png",
+    heroImage: "/sub-products/framegard-system.png",
     heroSubtitle: "The critical mechanical and structural connection that prevents filmed glass from popping out under heavy impact.",
     descriptionTitle: "Securing the perimeter beyond the glass: frame-to-film structural reinforcement.",
     descriptionParagraphs: [
@@ -602,7 +602,7 @@ export const productsData: Record<string, Category> = {
       "Anchor Systems solve this vulnerability by physically binding the filmed glass pane directly to the structural window frame using structural silicones, flexible gaskets, or engineered aluminum clamping profiles.",
       "Tested and compliant with demanding GSA, ASTM, and blast-mitigation criteria, anchor systems represent the ultimate standard in facility hardening."
     ],
-    descriptionImage: "/sub-products/anchor-systems.png",
+    descriptionImage: "/sub-products/wet-glaze-system.png",
     subProducts: {
       "wet-glaze-system": {
         name: "Wet Glaze System",
@@ -796,7 +796,7 @@ export const productsData: Record<string, Category> = {
     name: "Marine Window Film",
     slug: "marine-window-film",
     shortDescription: "High-performance marine-grade solar and privacy window films engineered specifically for yachts, boats, and maritime vessels.",
-    heroImage: "/sub-products/magnum-ir.png",
+    heroImage: "/products/marine-window-film.jpg",
     heroSubtitle: "Corrosion-proof ceramic and hybrid films engineered to conquer ocean glare and high humidity.",
     descriptionTitle: "Specialized thermal defense and optical comfort for seafaring vessels and luxury yachts.",
     descriptionParagraphs: [
@@ -804,7 +804,7 @@ export const productsData: Record<string, Category> = {
       "Formulated with 100% non-corrosive ceramic and carbon nanomaterials, these films will never oxidize, discolor, or interfere with essential VHF radio, marine radar, autopilot, or satellite communication systems.",
       "They provide outstanding heat reduction for onboard air conditioning efficiency, eliminate blinding water glare for the captain, and enhance guest privacy in yacht staterooms."
     ],
-    descriptionImage: "/sub-products/magnum-black.png",
+    descriptionImage: "/products/marine-window-film.jpg",
     subProducts: {
       "xenith-ir": {
         name: "Xenith IR",
@@ -844,14 +844,14 @@ export const productsData: Record<string, Category> = {
         slug: "magnum-ir",
         shortDescription: "High-performance ceramic heat-rejecting film with balanced shading and glare suppression.",
         subtitle: "Superior thermal comfort and glare dampening for salon areas and yacht cabins.",
-        heroImage: "/sub-products/magnum-ir.png",
+        heroImage: "/sub-products/magnum-ir.webp",
         descriptionTitle: "Exceptional heat and glare suppression for maritime leisure spaces.",
         descriptionParagraphs: [
           "Magnum IR combines high infrared rejection with comfortable tint levels, dramatically reducing water glare and creating a tranquil, relaxed ambiance inside yacht salons.",
           "Its advanced nano-ceramic matrix blocks 99% of UV rays, shielding exquisite marine upholstery, teak woodwork, and custom leather finishes from sun damage.",
           "Engineered to deliver heavy thermal relief, easing the continuous electrical load on marine generators and chiller plants."
         ],
-        descriptionImage: "/sub-products/magnum-ir.png",
+        descriptionImage: "/sub-products/magnum-ir.webp",
         stats: [
           { label: "Infrared Rejection", value: "Up to 90%" },
           { label: "Glare Reduction", value: "Up to 80%" },
@@ -877,14 +877,14 @@ export const productsData: Record<string, Category> = {
         slug: "magnum-black",
         shortDescription: "Deep, elegant marine privacy film delivering dark shading and VIP stateroom seclusion.",
         subtitle: "Deep charcoal tone providing luxurious privacy and dramatic exterior styling.",
-        heroImage: "/sub-products/magnum-black.png",
+        heroImage: "/sub-products/magnum-black.webp",
         descriptionTitle: "Total stateroom privacy and sleek exterior aesthetics for luxury vessels.",
         descriptionParagraphs: [
           "Magnum Black gives yacht hulls and cabin windows a rich, dark charcoal exterior profile that creates a unified, modern silhouette on the water.",
           "It provides complete daytime privacy for guest staterooms and VIP suites, shielding occupants from dockside onlookers and neighboring vessels at anchor.",
           "Designed with color-stable carbon compounds that will never turn purple or bubble despite constant exposure to harsh marine sun."
         ],
-        descriptionImage: "/sub-products/magnum-black.png",
+        descriptionImage: "/sub-products/magnum-black.webp",
         stats: [
           { label: "Glare Reduction", value: "Up to 93%" },
           { label: "Stateroom Privacy", value: "VIP High" },

@@ -32,7 +32,7 @@ const products = [
     title: "Anchor Systems",
     slug: "anchor-systems",
     description: "Advanced structural silicone and mechanical profile attachments that bind filmed glass securely to window frames.",
-    image: "/sub-products/anchor-systems.png",
+    image: "/sub-products/framegard-system.png",
   },
   {
     id: 5,
@@ -47,7 +47,7 @@ const products = [
     title: "Marine Window Film",
     slug: "marine-window-film",
     description: "Corrosion-proof ceramic and privacy window films engineered specifically for luxury yachts, boats, and maritime vessels.",
-    image: "/sub-products/magnum-ir.png",
+    image: "/products/marine-window-film.jpg",
   },
 ];
 

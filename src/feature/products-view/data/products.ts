@@ -451,7 +451,7 @@ export const productsData: Record<string, Category> = {
     name: "Exterior Sun Control Window Film",
     slug: "exterior-sun-control-window-film",
     shortDescription: "Heavy-duty weather-resistant exterior films that stop heat at the first point of contact before it penetrates the glazing.",
-    heroImage: "/products/exterior-sun-control-film.png",
+    heroImage: "/products/exterior-sun-control.png",
     heroSubtitle: "Engineered Outside Weather (OSW) films for skylights, double-glazed units, and hard-to-access facades.",
     descriptionTitle: "Maximum solar defense applied directly to the outside face of the glass.",
     descriptionParagraphs: [
@@ -594,7 +594,7 @@ export const productsData: Record<string, Category> = {
     name: "Anchor Systems",
     slug: "anchor-systems",
     shortDescription: "Advanced structural attachment systems anchoring safety-filmed glass directly into the window frame to withstand severe blasts and forced entry.",
-    heroImage: "/sub-products/anchor-systems.png",
+    heroImage: "/sub-products/framegard-system.png",
     heroSubtitle: "The critical mechanical and structural connection that prevents filmed glass from popping out under heavy impact.",
     descriptionTitle: "Securing the perimeter beyond the glass: frame-to-film structural reinforcement.",
     descriptionParagraphs: [
@@ -602,7 +602,7 @@ export const productsData: Record<string, Category> = {
       "Anchor Systems solve this vulnerability by physically binding the filmed glass pane directly to the structural window frame using structural silicones, flexible gaskets, or engineered aluminum clamping profiles.",
       "Tested and compliant with demanding GSA, ASTM, and blast-mitigation criteria, anchor systems represent the ultimate standard in facility hardening."
     ],
-    descriptionImage: "/sub-products/anchor-systems.png",
+    descriptionImage: "/sub-products/wet-glaze-system.png",
     subProducts: {
       "wet-glaze-system": {
         name: "Wet Glaze System",
@@ -796,7 +796,7 @@ export const productsData: Record<string, Category> = {
     name: "Marine Window Film",
     slug: "marine-window-film",
     shortDescription: "High-performance marine-grade solar and privacy window films engineered specifically for yachts, boats, and maritime vessels.",
-    heroImage: "/sub-products/magnum-ir.png",
+    heroImage: "/products/marine-window-film.jpg",
     heroSubtitle: "Corrosion-proof ceramic and hybrid films engineered to conquer ocean glare and high humidity.",
     descriptionTitle: "Specialized thermal defense and optical comfort for seafaring vessels and luxury yachts.",
     descriptionParagraphs: [
@@ -804,7 +804,7 @@ export const productsData: Record<string, Category> = {
       "Formulated with 100% non-corrosive ceramic and carbon nanomaterials, these films will never oxidize, discolor, or interfere with essential VHF radio, marine radar, autopilot, or satellite communication systems.",
       "They provide outstanding heat reduction for onboard air conditioning efficiency, eliminate blinding water glare for the captain, and enhance guest privacy in yacht staterooms."
     ],
-    descriptionImage: "/sub-products/magnum-black.png",
+    descriptionImage: "/products/marine-window-film.jpg",
     subProducts: {
       "xenith-ir": {
         name: "Xenith IR",

@@ -27,7 +27,7 @@ const products = [
   {
     id: 4,
     title: "Anchor Systems",
-    image: "/sub-products/anchor-systems.png",
+    image: "/sub-products/framegard-system.png",
     href: "/products/anchor-systems",
   },
   {
@@ -39,7 +39,7 @@ const products = [
   {
     id: 6,
     title: "Marine Window Film",
-    image: "/sub-products/magnum-ir.png",
+    image: "/products/marine-window-film.jpg",
     href: "/products/marine-window-film",
   },
 ];

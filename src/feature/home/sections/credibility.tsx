@@ -12,12 +12,12 @@ export default function Credibility() {
           <img 
             src="/logo/Solar-Gard-Saint-Gobain.webp" 
             alt="Solar Gard Saint-Gobain Authorised Premium Partner" 
-            className="w-[140px] md:w-[180px] h-auto object-contain mx-auto"
+            className="w-[210px] md:w-[270px] h-auto object-contain mx-auto"
           />
         </div>
 
         <p className="max-w-3xl text-lg md:text-2xl font-medium tracking-tight text-[var(--color-deep-forest)] leading-relaxed">
-          We provide world-class window film technology engineered for solar heat control, anti-shatter safety, and architectural comfort.
+          We provide world-class window film technology engineered for solar heat control, anti-shatter safety, and lasting indoor comfort.
         </p>
       </div>
     </section>

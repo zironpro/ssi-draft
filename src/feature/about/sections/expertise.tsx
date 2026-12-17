@@ -9,9 +9,9 @@ if (typeof window !=="undefined") {
 }
 
 const stats = [
- { value:"15+", label:"Years Experience" },
+ { value:"14+", label:"Years Experience" },
  { value:"10K+", label:"Projects Delivered" },
- { value:"99%", label:"Client Satisfaction" },
+ { value:"4.9★", label:"Rated on Google Reviews" },
  { value:"50+", label:"Global Partners" }
 ];
 

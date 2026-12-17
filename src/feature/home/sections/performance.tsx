@@ -13,7 +13,7 @@ const benefits = [
   },
   {
     title: "Certified In-House Installation",
-    desc: "Precision installation by factory-trained specialists, with no compromise on quality.",
+    desc: "Precision installation of safety and security films and solar control glazing by factory-trained specialists.",
     icon: BadgeCheck,
   },
   {
